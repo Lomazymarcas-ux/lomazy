@@ -1413,3 +1413,17 @@ footer {
     align-items: flex-start;
   }
 }
+@media (max-width: 899px) {
+  .hero-star-wrap {
+    width: min(520px, 120vw);
+    height: min(520px, 120vw);
+    opacity: 0.35;
+    z-index: 0;
+  }
+  .hero-layout {
+    z-index: 3;
+  }
+  #hero {
+    padding: 96px 20px 48px;
+  }
+}
