@@ -1499,3 +1499,30 @@ footer {
   .pesquisa-steps { grid-template-columns: repeat(3, 1fr); }
   .pesquisa-steps li { align-items: flex-start; }
 }
+
+/* ===== Padrão empresa (24/12/2026) ===== */
+.nav-actions{display:flex;gap:10px;align-items:center}
+.nav-whats{color:#25d366;border:1px solid rgba(37,211,102,.55);padding:9px 16px;border-radius:100px;font-weight:600;font-size:14px;text-decoration:none;white-space:nowrap}
+.nav-whats:hover{background:rgba(37,211,102,.12)}
+.hero-points{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:10px}
+.hero-points li{position:relative;padding-left:28px;color:var(--text,#f5f0ea);font-size:16px}
+.hero-points li::before{content:"✓";position:absolute;left:0;top:0;color:#ff6a00;font-weight:800}
+#confianca{border-top:1px solid rgba(255,106,0,.25);border-bottom:1px solid rgba(255,106,0,.25);background:rgba(255,106,0,.05)}
+.confianca-grid{max-width:1100px;margin:0 auto;padding:26px 20px;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;text-align:center}
+.confianca-item strong{display:block;font-family:"Barlow Condensed",sans-serif;font-size:26px;letter-spacing:.04em;color:#ff6a00;text-transform:uppercase}
+.confianca-item span{font-size:14px;opacity:.85}
+.inclui-list{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.inclui-list li{border:1px solid rgba(255,106,0,.3);border-radius:14px;padding:20px;background:rgba(255,255,255,.03)}
+.inclui-list strong{display:block;font-size:18px;margin-bottom:6px}
+.inclui-list strong::before{content:"✓ ";color:#ff6a00;font-weight:800}
+.inclui-list span{font-size:15px;opacity:.88;line-height:1.5}
+.inclui-cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:34px}
+.cta-btn--whats{background:#25d366;color:#062b16}
+.cta-btn--whats:hover{filter:brightness(1.07)}
+.whats-float{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25d366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.45);text-decoration:none}
+.whats-float:hover{filter:brightness(1.08)}
+@media (max-width:760px){
+  .confianca-grid{grid-template-columns:repeat(2,1fr)}
+  .nav-whats{display:none}
+  .inclui-cta .cta-btn{width:100%;text-align:center}
+}
