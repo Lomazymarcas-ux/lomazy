@@ -1413,6 +1413,8 @@ footer {
     align-items: flex-start;
   }
 }
+
+/* Mobile hero fix — 24/12/2026: star decorativa não cobre título/formulário */
 @media (max-width: 899px) {
   .hero-star-wrap {
     width: min(520px, 120vw);
@@ -1426,4 +1428,75 @@ footer {
   #hero {
     padding: 96px 20px 48px;
   }
+}
+
+/* Pesquise sua marca — Fase 1, mobile-first */
+.pesquise-title {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: clamp(28px, 8vw, 40px);
+  line-height: 1.05;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: #fff;
+  margin: 0 0 20px;
+}
+.consent-group { margin: 4px 0 16px; }
+.consent-label {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  line-height: 1.45;
+  color: rgba(255,255,255,0.78);
+  text-transform: none;
+  letter-spacing: normal;
+}
+.consent-label input[type="checkbox"] {
+  flex: 0 0 auto;
+  width: 20px;
+  height: 20px;
+  margin-top: 1px;
+  accent-color: #ff6a00;
+}
+.consent-group .field-error { display: block; margin-top: 8px; }
+#como-funciona-pesquisa { padding: 72px 0; }
+.pesquisa-steps {
+  margin: 28px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: pesquisa-step;
+  display: grid;
+  gap: 14px;
+}
+.pesquisa-steps li {
+  counter-increment: pesquisa-step;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 18px;
+  border: 1px solid rgba(255,106,0,0.28);
+  border-radius: 16px;
+  background: rgba(255,255,255,0.03);
+  color: rgba(255,255,255,0.88);
+  font-size: 17px;
+  line-height: 1.4;
+}
+.pesquisa-steps li::before {
+  content: counter(pesquisa-step);
+  flex: 0 0 auto;
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #ff6a00;
+  color: #111;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 20px;
+  font-weight: 800;
+}
+@media (min-width: 900px) {
+  .pesquisa-steps { grid-template-columns: repeat(3, 1fr); }
+  .pesquisa-steps li { align-items: flex-start; }
 }

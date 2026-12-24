@@ -168,73 +168,76 @@ document.getElementById('f-whats').addEventListener('input', function() {
   clearFieldError(this);
 });
 
-// Quando o browser preenche via autocomplete, formatar também
 document.getElementById('f-whats').addEventListener('change', function() {
   applyPhoneMask(this);
 });
 
-document.getElementById('f-nome').addEventListener('input', function() {
+['f-marca', 'f-atividade', 'f-nome'].forEach(function(id) {
+  document.getElementById(id).addEventListener('input', function() {
+    clearFieldError(this);
+  });
+});
+
+document.getElementById('f-consentimento').addEventListener('change', function() {
   clearFieldError(this);
 });
 
-document.getElementById('f-email').addEventListener('input', function() {
-  clearFieldError(this);
-});
+function submitPesquisaForm(event) {
+  if (event) event.preventDefault();
 
-function submitLeadForm() {
-  const nome  = document.getElementById('f-nome');
-  const email = document.getElementById('f-email');
+  const marca = document.getElementById('f-marca');
+  const atividade = document.getElementById('f-atividade');
+  const nome = document.getElementById('f-nome');
   const whats = document.getElementById('f-whats');
+  const consentimento = document.getElementById('f-consentimento');
 
   let valid = true;
+  let firstInvalid = null;
 
-  if (!nome.value.trim() || nome.value.trim().split(' ').length < 2) {
-    showFieldError(nome, 'Informe nome e sobrenome');
-    valid = false;
-  } else { clearFieldError(nome); }
+  function check(input, error) {
+    if (error) {
+      showFieldError(input, error);
+      valid = false;
+      if (!firstInvalid) firstInvalid = input;
+    } else {
+      clearFieldError(input);
+    }
+  }
 
-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email.value.trim())) {
-    showFieldError(email, 'Informe um e-mail válido');
-    valid = false;
-  } else { clearFieldError(email); }
+  check(marca, marca.value.trim().length < 2 ? 'Informe o nome da marca' : null);
+  check(atividade, atividade.value.trim().length < 3 ? 'Informe o que a empresa vende ou faz' : null);
+  check(nome, nome.value.trim().length < 2 ? 'Informe seu nome' : null);
+  check(whats, validatePhone(whats));
+  check(consentimento, consentimento.checked ? null : 'É necessário autorizar o uso dos dados para o retorno da pesquisa');
 
-  const phoneErr = validatePhone(whats);
-  if (phoneErr) {
-    showFieldError(whats, phoneErr);
-    valid = false;
-  } else { clearFieldError(whats); }
+  if (!valid) {
+    if (firstInvalid) firstInvalid.focus();
+    return false;
+  }
 
-  if (!valid) return;
+  if (typeof gtag === 'function') {
+    gtag('event', 'conversion', {
+      'send_to': 'AW-18011864797/qlirCNzGwYccEN393IxD',
+      'value': 1.0,
+      'currency': 'BRL'
+    });
+  }
 
-  // Envia lead por email (Google Apps Script)
-  fetch('https://script.google.com/macros/s/AKfycbzbKOCxAIaTg_iwsRW58Gg-n4DFNBBeDTaQBJ6MQ2XVTcRkkQdwTvVqGrjWPGyZJKGE/exec', {
-    method: 'POST',
-    mode: 'no-cors',
-    headers: { 'Content-Type': 'text/plain' },
-    body: JSON.stringify({
-      nome:     nome.value.trim(),
-      email:    email.value.trim(),
-      whatsapp: whats.value.trim(),
-    })
-  }).catch(() => {});
-
-   // Dispara conversão Google Ads
-gtag('event', 'conversion', {
-  'send_to': 'AW-18011864797/qlirCNzGwYccEN393IxD',
-  'value': 1.0,
-  'currency': 'BRL'
-});
-
-  const primeiroNome = nome.value.trim().split(' ')[0];
-  const mensagem = 'Olá! Meu nome é ' + primeiroNome + ' e quero registrar minha marca no INPI.';
+  const mensagem =
+    'Quero a pesquisa da marca ' + marca.value.trim() +
+    '. Atividade: ' + atividade.value.trim() +
+    '. Nome: ' + nome.value.trim() + '.';
   const whatsUrl = 'https://wa.me/5581995689180?text=' + encodeURIComponent(mensagem);
 
   document.getElementById('success-whats-btn').href = whatsUrl;
-  document.getElementById('stage-form').style.display    = 'none';
+  document.getElementById('stage-form').style.display = 'none';
   document.getElementById('stage-success').style.display = 'block';
 
   window.open(whatsUrl, '_blank', 'noopener');
+  return true;
 }
+
+document.getElementById('pesquisa-form').addEventListener('submit', submitPesquisaForm);
 
 /* --- FAQ accordion --- */
 function toggleFaq(btn) {

@@ -7,7 +7,7 @@
     <title>LOMAZY — Registro de Marcas no INPI | Proteja Sua Marca</title>
     <meta
       name="description"
-      content="Verifique gratuitamente se sua marca pode ser registrada no INPI. A Lomazy cuida de todo o processo — análise, protocolo e acompanhamento."
+      content="Solicite a pesquisa da sua marca na base do INPI e receba a análise de risco pelo WhatsApp."
     />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://lomazy.com.br/" />
@@ -21,7 +21,7 @@
     />
     <meta
       property="og:description"
-      content="Verifique gratuitamente se sua marca pode ser registrada no INPI. Análise gratuita, processo seguro e acompanhamento até a aprovação."
+      content="Pesquisa de marca na base do INPI com análise de risco feita por advogado. A pesquisa não garante o registro."
     />
     <meta
       property="og:image"
@@ -37,7 +37,7 @@
     <meta name="twitter:title" content="LOMAZY — Registro de Marcas no INPI" />
     <meta
       name="twitter:description"
-      content="Verifique gratuitamente se sua marca pode ser registrada no INPI. Análise gratuita e processo seguro."
+      content="Pesquisa de marca na base do INPI com análise de risco feita por advogado."
     />
     <meta
       name="twitter:image"
@@ -53,10 +53,9 @@
         "url": "https://lomazy.com.br",
         "logo": "https://lomazy.com.br/images/logo.webp",
         "image": "https://lomazy.com.br/images/og-cover.jpg",
-        "description": "Plataforma especializada em registro de marcas no INPI Brasil. Verificação gratuita de disponibilidade e acompanhamento completo do processo.",
+        "description": "Pesquisa de marcas na base do INPI Brasil, com análise de risco feita por advogado. A pesquisa não garante o registro.",
         "areaServed": { "@type": "Country", "name": "Brasil" },
         "serviceType": "Registro de Marcas",
-        "priceRange": "$$",
         "knowsLanguage": "pt-BR",
         "availableChannel": {
           "@type": "ServiceChannel",
@@ -74,10 +73,10 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Quanto custa registrar uma marca?",
+            "name": "A pesquisa garante o registro da marca?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "O custo varia conforme o porte da empresa e o número de classes desejadas. MEIs e microempresas têm desconto nas taxas do INPI. Além das taxas governamentais, cobramos pelos serviços de análise, protocolo e acompanhamento. Entre em contato para receber um orçamento personalizado."
+              "text": "Não. A pesquisa apresenta uma análise de risco a partir dos processos encontrados na base do INPI. A decisão sobre o registro cabe ao INPI."
             }
           },
           {
@@ -85,7 +84,7 @@
             "name": "Quanto tempo demora o processo de registro no INPI?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "O processo de registro no INPI costuma levar entre 18 e 24 meses até a concessão final do certificado. No entanto, assim que o pedido é protocolado, sua marca já está com proteção preliminar — o que garante anterioridade de data desde o primeiro dia."
+              "text": "O processo de registro no INPI costuma levar entre 18 e 24 meses até a decisão final. O protocolo registra a data do pedido, que é considerada na análise de anterioridade."
             }
           },
           {
@@ -93,7 +92,7 @@
             "name": "Posso registrar uma marca sendo MEI?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Sim. MEIs têm o direito de registrar marcas no INPI e ainda contam com desconto nas taxas oficiais. O registro é feito no CPF ou CNPJ do MEI e confere os mesmos direitos de exclusividade que empresas de maior porte."
+              "text": "Sim. O MEI pode pedir o registro de marca no INPI para a atividade que exerce. A análise considera o nome, a atividade e os processos anteriores encontrados."
             }
           },
           {
@@ -156,7 +155,7 @@
           height="50"
         />
       </a>
-      <a href="#hero" class="nav-cta">Verificar minha marca</a>
+      <a href="#pesquise" class="nav-cta">Pesquise sua marca</a>
     </nav>
 
     <!-- ===========================
@@ -426,87 +425,60 @@
           </div>
 
           <h1>
-            Proteja sua marca antes que<br /><em>alguém registre primeiro.</em>
+            Pesquise sua marca<br /><em>antes de investir no nome.</em>
           </h1>
 
           <p class="hero-sub">
-            Verifique gratuitamente se o nome da sua marca pode ser registrado
-            no INPI.
+            Informe o nome e a atividade. Pesquisamos na base do INPI e você
+            recebe a análise de risco pelo WhatsApp.
           </p>
         </div>
         <!-- /hero-left -->
 
         <div class="hero-right">
-          <div class="search-box" id="simulator">
+          <div class="search-box" id="pesquise">
             <div id="stage-form">
               <div class="sim-header">
-                <p class="sim-step-label">
-                  Fale com um especialista gratuitamente
-                </p>
+                <h2 class="pesquise-title">Pesquise sua marca</h2>
               </div>
-              <div class="form-row form-row--single">
-                <div class="form-group">
-                  <label>Nome</label>
-                  <input
-                    type="text"
-                    id="f-nome"
-                    placeholder="Digite seu nome"
-                    autocomplete="name"
-                    name="name"
-                  />
+              <form id="pesquisa-form" novalidate>
+                <div class="form-row form-row--single">
+                  <div class="form-group">
+                    <label for="f-marca">Nome da marca</label>
+                    <input type="text" id="f-marca" placeholder="Ex.: Lomazy" autocomplete="off" name="marca" />
+                  </div>
                 </div>
-              </div>
-              <div class="form-row">
-                <div class="form-group">
-                  <label>E-mail</label>
-                  <input
-                    type="email"
-                    id="f-email"
-                    placeholder="seu@email.com"
-                    autocomplete="email"
-                    name="email"
-                    inputmode="email"
-                  />
+                <div class="form-row form-row--single">
+                  <div class="form-group">
+                    <label for="f-atividade">O que a empresa vende ou faz</label>
+                    <input type="text" id="f-atividade" placeholder="Ex.: roupas, restaurante, software" autocomplete="off" name="atividade" />
+                  </div>
                 </div>
-                <div class="form-group">
-                  <label>WhatsApp</label>
-                  <input
-                    type="tel"
-                    id="f-whats"
-                    placeholder="(11) 99999-9999"
-                    autocomplete="tel"
-                    name="tel"
-                    maxlength="15"
-                    inputmode="numeric"
-                  />
+                <div class="form-row form-row--single">
+                  <div class="form-group">
+                    <label for="f-nome">Seu nome</label>
+                    <input type="text" id="f-nome" placeholder="Digite seu nome" autocomplete="name" name="name" />
+                  </div>
                 </div>
-              </div>
-              <button class="form-submit" onclick="submitLeadForm()">
-                Quero registrar minha marca
-              </button>
-              <p class="form-privacy">
-                Seus dados são usados apenas para entrarmos em contato. Sem
-                spam.
-              </p>
+                <div class="form-row form-row--single">
+                  <div class="form-group">
+                    <label for="f-whats">WhatsApp</label>
+                    <input type="tel" id="f-whats" placeholder="(11) 99999-9999" autocomplete="tel" name="tel" maxlength="15" inputmode="numeric" />
+                  </div>
+                </div>
+                <div class="form-group consent-group">
+                  <label class="consent-label" for="f-consentimento">
+                    <input type="checkbox" id="f-consentimento" name="consentimento" />
+                    <span>Autorizo o uso dos dados informados para receber o retorno da pesquisa pelo WhatsApp, conforme a LGPD.</span>
+                  </label>
+                </div>
+                <button class="form-submit" type="submit">Solicitar pesquisa</button>
+              </form>
             </div>
 
-            <div id="stage-success" class="result-ok" style="display: none">
-              <div class="result-top">
-                <div class="result-badge">Dados recebidos</div>
-              </div>
-              <div class="result-title">Continue a conversa no WhatsApp</div>
-              <div class="result-note">
-                Abrimos uma conversa com um especialista da Lomazy no WhatsApp.
-                Se ela não abriu automaticamente, clique no botão abaixo.
-              </div>
-              <a
-                id="success-whats-btn"
-                class="form-submit form-submit--link"
-                href="https://wa.me/5581995689180"
-                target="_blank"
-                rel="noopener"
-                >Abrir conversa no WhatsApp</a
-              >
+            <div id="stage-success" class="result-ok" style="display: none" role="status">
+              <div class="result-title">Recebemos seu pedido. A análise é feita por advogado e o retorno é pelo WhatsApp.</div>
+              <a id="success-whats-btn" class="form-submit form-submit--link" href="https://wa.me/5581995689180" target="_blank" rel="noopener">Abrir conversa no WhatsApp</a>
             </div>
           </div>
           <!-- /search-box -->
@@ -515,10 +487,23 @@
       </div>
       <!-- /hero-layout -->
 
-      <p class="hero-stat">
-        Mais de <strong>382.000 pedidos</strong> de registro foram feitos no
-        INPI em 2024.
-      </p>
+    </section>
+
+    <!-- ===========================
+     PESQUISE SUA MARCA — COMO FUNCIONA
+=========================== -->
+    <section id="como-funciona-pesquisa">
+      <div class="section-inner">
+        <div class="fade-in">
+          <p class="section-label">Pesquise sua marca</p>
+          <h2 class="section-title">Como funciona</h2>
+          <ol class="pesquisa-steps">
+            <li>Você informa o nome e a atividade.</li>
+            <li>Pesquisamos na base do INPI.</li>
+            <li>Você recebe a análise de risco.</li>
+          </ol>
+        </div>
+      </div>
     </section>
     <!-- ===========================
      WHY REGISTER
@@ -528,11 +513,10 @@
         <div class="fade-in">
           <p class="section-label">Por que registrar</p>
           <h2 class="section-title">
-            Ter CNPJ não é suficiente.<br />Só o INPI garante a exclusividade.
+            Ter CNPJ não é suficiente.<br />A exclusividade depende do registro no INPI.
           </h2>
           <p class="section-sub">
-            Sem o registro, qualquer concorrente pode usar seu nome e você não
-            terá respaldo legal para impedir.
+            Sem o registro, a proteção do nome é limitada e disputas sobre o uso podem ser mais difíceis.
           </p>
         </div>
 
@@ -579,11 +563,9 @@
               />
               <circle cx="24" cy="25" r="3" fill="#ff6a00" />
             </svg>
-            <h3>Quem registra primeiro tem o direito</h3>
+            <h3>Anterioridade importa</h3>
             <p>
-              O sistema brasileiro adota o princípio da anterioridade: quem
-              protocola o pedido primeiro no INPI tem prioridade sobre o uso da
-              marca.
+              Pedidos anteriores no INPI são considerados na análise. Por isso a pesquisa compara o nome com os processos já existentes.
             </p>
           </div>
           <div class="why-card fade-in">
@@ -603,8 +585,7 @@
             </svg>
             <h3>Evite disputas jurídicas</h3>
             <p>
-              Com o registro em mãos, você pode acionar judicialmente quem usar
-              sua marca sem autorização, em todo o território nacional.
+              O registro concedido define o direito de uso da marca no território nacional, nos termos da decisão do INPI.
             </p>
           </div>
         </div>
@@ -617,9 +598,9 @@
     <section id="how">
       <div class="section-inner">
         <div class="fade-in" style="text-align: center; margin-bottom: 80px">
-          <p class="section-label">Como funciona</p>
+          <p class="section-label">Etapas do registro</p>
           <h2 class="section-title">
-            Três etapas para proteger<br />o que é seu
+            Da pesquisa<br />ao acompanhamento
           </h2>
         </div>
 
@@ -645,8 +626,7 @@
             </div>
             <h3>Busca de viabilidade</h3>
             <p>
-              Realizamos uma análise completa da base do INPI para verificar se
-              o nome desejado está disponível para registro.
+              Pesquisamos o nome e a atividade na base do INPI e apresentamos a análise de risco.
             </p>
           </div>
           <div class="step">
@@ -671,8 +651,7 @@
             </div>
             <h3>Protocolo no INPI</h3>
             <p>
-              Cuidamos de toda a documentação e protocolo do pedido de registro
-              junto ao INPI, com a classe correta para seu negócio.
+              Se você decidir protocolar, preparamos a documentação e o pedido na classe correspondente à atividade.
             </p>
           </div>
         </div>
@@ -691,17 +670,16 @@
               </svg>
             </div>
             <p class="step-final-num">Etapa 03</p>
-            <h3 class="step-final-title">Acompanhamento até a aprovação</h3>
+            <h3 class="step-final-title">Acompanhamento do processo</h3>
             <p class="step-final-desc">
-              Monitoramos todo o processo e respondemos eventuais exigências do
-              INPI. No final, você recebe o
-              <strong>Certificado de Registro de Marca</strong> — o documento
-              oficial que garante a exclusividade do seu nome.
+              Acompanhamos as publicações do processo e orientamos sobre
+              eventuais exigências do INPI. A concessão depende da análise do
+              Instituto.
             </p>
             <ul class="step-final-list">
-              <li>Acompanhamento até a concessão do certificado</li>
+              <li>Acompanhamento das publicações do processo</li>
               <li>Validade de 10 anos, renovável indefinidamente</li>
-              <li>Proteção em todo o território nacional</li>
+              <li>Registro com validade em todo o território nacional, quando concedido</li>
               <li>Documento emitido diretamente pelo INPI</li>
             </ul>
           </div>
@@ -732,7 +710,7 @@
                     stroke-linejoin="round"
                   />
                 </svg>
-                Certificado oficial INPI
+                Certificado emitido pelo INPI, quando concedido
               </div>
             </div>
           </div>
@@ -799,8 +777,7 @@
             </svg>
             <h3>E-commerce</h3>
             <p>
-              Lojas online que vendem em marketplaces e precisam de
-              exclusividade
+              Lojas online que vendem em marketplaces e usam um nome próprio
             </p>
           </div>
           <div class="who-card">
@@ -859,8 +836,7 @@
             </svg>
             <h3>Empresas em crescimento</h3>
             <p>
-              Negócios que estão se expandindo e precisam garantir a
-              exclusividade nacional
+              Negócios que estão se expandindo e querem avaliar o registro do nome
             </p>
           </div>
         </div>
@@ -868,21 +844,21 @@
     </section>
 
     <!-- ===========================
-     DUPLA GARANTIA
+     ANÁLISE ANTES DO PROTOCOLO
 =========================== -->
     <section id="garantia">
       <div class="section-inner">
         <div class="fade-in" style="text-align: center; margin-bottom: 48px">
           <p class="section-label">Nosso compromisso</p>
           <h2 class="section-title">
-            Dupla garantia para<br />você registrar com segurança
+            Análise antes<br />do protocolo
           </h2>
           <p
             class="section-sub"
             style="text-align: center; max-width: 520px; margin: 0 auto"
           >
-            Assumimos o risco junto com você. Se o pedido for negado, corremos
-            por nossa conta.
+            A pesquisa mostra os processos encontrados e o risco identificado
+            antes de qualquer decisão de protocolo.
           </p>
         </div>
         <div class="garantia-grid fade-in">
@@ -911,11 +887,10 @@
               </svg>
             </div>
             <div class="garantia-selo-num">01</div>
-            <h3 class="garantia-selo-title">Análise prévia gratuita</h3>
+            <h3 class="garantia-selo-title">Pesquisa na base do INPI</h3>
             <p class="garantia-selo-desc">
-              Antes de protocolar qualquer pedido, verificamos a viabilidade do
-              registro na base do INPI. Você só paga quando temos segurança de
-              prosseguir.
+              Antes de protocolar qualquer pedido, pesquisamos o nome e a
+              atividade na base do INPI e apresentamos a análise de risco.
             </p>
           </div>
           <div class="garantia-divider"></div>
@@ -953,14 +928,12 @@
             </div>
             <div class="garantia-selo-num garantia-selo-num--destaque">02</div>
             <h3 class="garantia-selo-title">
-              Se for negado, o próximo é por nossa conta
+              Revisão feita por advogado
             </h3>
             <p class="garantia-selo-desc">
-              Se o seu pedido de registro for indeferido, o pedido de uma nova
-              marca é por nossa conta. Sem custos de honorários adicionais. (A
-              taxa oficial do INPI segue sendo de responsabilidade do cliente.)
+              A análise é revisada por advogado antes do retorno pelo WhatsApp.
+              A pesquisa não garante o registro; a decisão cabe ao INPI.
             </p>
-            <div class="garantia-tag">Garantia exclusiva</div>
           </div>
         </div>
       </div>
@@ -971,11 +944,11 @@
 =========================== -->
     <section id="cta">
       <div class="cta-inner fade-in">
-        <p class="section-label" style="text-align: center">Comece agora</p>
+        <p class="section-label" style="text-align: center">Pesquise sua marca</p>
         <h2 class="section-title" style="text-align: center">
-          Descubra agora se sua marca<br />pode ser registrada.
+          Solicite a pesquisa e receba<br />a análise de risco.
         </h2>
-        <a href="#hero" class="cta-btn">Verificar minha marca</a>
+        <a href="#pesquise" class="cta-btn">Solicitar pesquisa</a>
       </div>
     </section>
 
@@ -994,7 +967,7 @@
         <div class="faq-list fade-in">
           <div class="faq-item">
             <button class="faq-q" onclick="toggleFaq(this)">
-              Quanto custa registrar uma marca?
+              A pesquisa garante o registro da marca?
               <svg class="faq-arrow" viewBox="0 0 20 20" fill="none">
                 <path
                   d="M5 7.5l5 5 5-5"
@@ -1005,11 +978,9 @@
               </svg>
             </button>
             <div class="faq-a">
-              O custo varia conforme o porte da empresa e o número de classes
-              desejadas. MEIs e microempresas têm desconto nas taxas do INPI.
-              Além das taxas governamentais, cobramos pelos serviços de análise,
-              protocolo e acompanhamento. Entre em contato para receber um
-              orçamento personalizado.
+              Não. A pesquisa apresenta uma análise de risco a partir dos
+              processos encontrados na base do INPI. A decisão sobre o registro
+              cabe ao INPI.
             </div>
           </div>
           <div class="faq-item">
@@ -1026,9 +997,8 @@
             </button>
             <div class="faq-a">
               O processo de registro no INPI costuma levar entre 18 e 24 meses
-              até a concessão final do certificado. No entanto, assim que o
-              pedido é protocolado, sua marca já está com proteção preliminar —
-              o que garante anterioridade de data desde o primeiro dia.
+              até a decisão final. O protocolo registra a data do pedido, que é
+              considerada na análise de anterioridade.
             </div>
           </div>
           <div class="faq-item">
@@ -1044,10 +1014,9 @@
               </svg>
             </button>
             <div class="faq-a">
-              Sim. MEIs têm o direito de registrar marcas no INPI e ainda contam
-              com desconto nas taxas oficiais. O registro é feito no CPF ou CNPJ
-              do MEI e confere os mesmos direitos de exclusividade que empresas
-              de maior porte.
+              Sim. O MEI pode pedir o registro de marca no INPI para a
+              atividade que exerce. A análise considera o nome, a atividade e
+              os processos anteriores encontrados.
             </div>
           </div>
           <div class="faq-item">
@@ -1085,8 +1054,7 @@
             </h2>
             <p class="sobre-desc">
               A Lomazy atua na proteção jurídica de marcas, auxiliando empresas
-              e empreendedores a garantirem exclusividade e segurança no uso de
-              seus nomes. Nosso trabalho envolve análise técnica e
+              e empreendedores a avaliarem o registro e o uso de seus nomes. Nosso trabalho envolve análise técnica e
               acompanhamento completo do processo de registro junto ao INPI.
             </p>
             <p class="sobre-desc">
@@ -1111,8 +1079,7 @@
                 <p class="sobre-role">
                   Advogado especialista em propriedade intelectual, Davi conduz
                   pessoalmente cada análise de viabilidade e acompanha os
-                  processos de registro junto ao INPI — garantindo rigor técnico
-                  e segurança jurídica em cada etapa.
+                  processos de registro junto ao INPI.
                 </p>
               </div>
             </div>
@@ -1120,29 +1087,20 @@
 
           <div class="sobre-numeros">
             <div class="sobre-num-item">
-              <span class="sobre-num">10+</span>
-              <span class="sobre-num-label"
-                >Anos de experiência em propriedade intelectual</span
-              >
-            </div>
-            <div class="sobre-num-item">
-              <span class="sobre-num">500+</span>
-              <span class="sobre-num-label"
-                >Marcas registradas com sucesso</span
-              >
-            </div>
-            <div class="sobre-num-item">
-              <span class="sobre-num">100%</span>
-              <span class="sobre-num-label"
-                >Acompanhamento até a concessão do certificado</span
-              >
-            </div>
-            <div class="sobre-num-item">
               <span class="sobre-num">INPI</span>
-              <span class="sobre-num-label"
-                >Processo oficial junto ao Instituto Nacional da Propriedade
-                Industrial</span
-              >
+              <span class="sobre-num-label">Base consultada na pesquisa</span>
+            </div>
+            <div class="sobre-num-item">
+              <span class="sobre-num">Risco</span>
+              <span class="sobre-num-label">Análise apresentada antes do protocolo</span>
+            </div>
+            <div class="sobre-num-item">
+              <span class="sobre-num">Advogado</span>
+              <span class="sobre-num-label">Revisão da análise antes do retorno</span>
+            </div>
+            <div class="sobre-num-item">
+              <span class="sobre-num">WhatsApp</span>
+              <span class="sobre-num-label">Canal de retorno da pesquisa</span>
             </div>
           </div>
         </div>
@@ -1165,19 +1123,17 @@
             />
           </a>
           <p class="footer-desc">
-            Registro de marcas com agilidade, segurança e acompanhamento
-            especializado junto ao INPI.
+            Pesquisa e registro de marcas junto ao INPI, com análise feita por advogado.
           </p>
         </div>
         <div class="footer-links">
           <a href="#why" class="footer-link">Por que registrar</a>
-          <a href="#how" class="footer-link">Como funciona</a>
+          <a href="#como-funciona-pesquisa" class="footer-link">Como funciona</a>
           <a href="#faq" class="footer-link">Perguntas frequentes</a>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© 2024 LOMAZY. Todos os direitos reservados.</span>
-        <span>Registro de Marcas no Brasil — INPI</span>
+        <span>Davi Lima do Nascimento | Advogado | OAB/PE 62.394. A pesquisa não garante o registro.</span>
       </div>
     </footer>
 
