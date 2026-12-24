@@ -73,6 +73,14 @@
         "mainEntity": [
           {
             "@type": "Question",
+            "name": "Quanto custa registrar a marca?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A pesquisa de viabilidade é grátis. O serviço de registro da Lomazy custa R$ 497,00 e inclui pesquisa, análise de risco, definição da classe, protocolo no INPI e acompanhamento. A taxa oficial do INPI é à parte: R$ 440,00 para MEI, pessoa física, ME e EPP, e R$ 880,00 para empresa normal."
+            }
+          },
+          {
+            "@type": "Question",
             "name": "A pesquisa garante o registro da marca?",
             "acceptedAnswer": {
               "@type": "Answer",
@@ -121,7 +129,7 @@
       href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@300;400;500&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=6" />
+    <link rel="stylesheet" href="styles.css?v=7" />
 
     <!-- Google tag (gtag.js) -->
     <script
@@ -551,6 +559,68 @@
         <div class="inclui-cta fade-in">
           <a href="#pesquise" class="cta-btn">Pesquisar minha marca</a>
         </div>
+      </div>
+    </section>
+
+
+    <!-- ===========================
+     PREÇO
+=========================== -->
+    <section id="preco">
+      <div class="section-inner">
+        <div class="fade-in">
+          <p class="section-label">Investimento</p>
+          <h2 class="section-title">Preço claro, sem surpresa</h2>
+          <p class="section-sub">
+            A pesquisa de viabilidade é grátis. Você só paga se decidir
+            registrar — e sabe desde já quanto custa.
+          </p>
+        </div>
+        <div class="preco-grid fade-in">
+          <div class="preco-card preco-card--destaque">
+            <p class="preco-nome">Pesquisa de viabilidade</p>
+            <p class="preco-valor">Grátis</p>
+            <p class="preco-desc">
+              Pesquisa do nome e da atividade na base do INPI, com análise de
+              risco revisada pelo responsável técnico. Sem compromisso: você
+              recebe a leitura do caso pelo WhatsApp e decide se quer seguir.
+            </p>
+            <a href="#pesquise" class="cta-btn">Solicitar pesquisa grátis</a>
+          </div>
+          <div class="preco-card">
+            <p class="preco-nome">Serviço de registro Lomazy</p>
+            <p class="preco-valor">R$ 497,00</p>
+            <p class="preco-desc">Inclui:</p>
+            <ul class="preco-lista">
+              <li>Pesquisa de viabilidade e análise de risco</li>
+              <li>Definição da classe da sua atividade</li>
+              <li>Preparação da documentação e protocolo no INPI</li>
+              <li>Acompanhamento do processo, com retorno pelo WhatsApp</li>
+              <li>Orientação em exigências e oposições</li>
+            </ul>
+          </div>
+          <div class="preco-card">
+            <p class="preco-nome">Taxa do INPI (à parte)</p>
+            <p class="preco-valor">R$ 440,00 <span>ou</span> R$ 880,00</p>
+            <p class="preco-desc">
+              A taxa oficial do INPI é paga à parte do serviço, direto ao
+              órgão. MEI, pessoa física, microempresa (ME) e empresa de
+              pequeno porte (EPP) pagam <strong>R$ 440,00</strong>. Empresa
+              normal, fora dessas categorias, paga o preço cheio:
+              <strong>R$ 880,00</strong>.
+            </p>
+            <p class="preco-total">
+              Total para começar: <strong>R$ 937,00</strong> (MEI, pessoa
+              física, ME ou EPP) ou <strong>R$ 1.377,00</strong> (empresa
+              normal).
+            </p>
+          </div>
+        </div>
+        <p class="preco-nota fade-in">
+          O pagamento do serviço não garante o registro: a decisão final é do
+          INPI. É por isso que a pesquisa vem antes do protocolo — para você
+          decidir com a análise de risco na mão.
+        </p>
       </div>
     </section>
 
@@ -1021,6 +1091,28 @@
         <div class="faq-list fade-in">
           <div class="faq-item">
             <button class="faq-q" onclick="toggleFaq(this)">
+              Quanto custa registrar a marca?
+              <svg class="faq-arrow" viewBox="0 0 20 20" fill="none">
+                <path
+                  d="M5 7.5l5 5 5-5"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </button>
+            <div class="faq-a">
+              A pesquisa de viabilidade é grátis. O serviço de registro da
+              Lomazy custa R$ 497,00 e inclui pesquisa, análise de risco,
+              definição da classe, protocolo no INPI e acompanhamento do
+              processo. A taxa oficial do INPI é à parte: R$ 440,00 para MEI,
+              pessoa física, microempresa (ME) e empresa de pequeno porte
+              (EPP), e R$ 880,00 para empresa normal. O pagamento não garante
+              o registro — a decisão final é do INPI.
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">
               A pesquisa garante o registro da marca?
               <svg class="faq-arrow" viewBox="0 0 20 20" fill="none">
                 <path
@@ -1238,6 +1330,7 @@
           <a href="#why" class="footer-link">Por que registrar</a>
           <a href="#como-funciona-pesquisa" class="footer-link">Como funciona</a>
           <a href="#inclui" class="footer-link">O que inclui</a>
+          <a href="#preco" class="footer-link">Preço</a>
           <a href="#faq" class="footer-link">Perguntas frequentes</a>
         </div>
       </div>
