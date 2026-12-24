@@ -25,7 +25,7 @@
     />
     <meta
       property="og:image"
-      content="https://lomazy.com.br/images/og-cover.jpg"
+      content="https://lomazy.com.br/images/og-cover.jpg?v=2"
     />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -41,7 +41,7 @@
     />
     <meta
       name="twitter:image"
-      content="https://lomazy.com.br/images/og-cover.jpg"
+      content="https://lomazy.com.br/images/og-cover.jpg?v=2"
     />
 
     <!-- JSON-LD: LegalService -->
@@ -52,7 +52,7 @@
         "name": "Lomazy",
         "url": "https://lomazy.com.br",
         "logo": "https://lomazy.com.br/images/logo.webp",
-        "image": "https://lomazy.com.br/images/og-cover.jpg",
+        "image": "https://lomazy.com.br/images/og-cover.jpg?v=2",
         "description": "Empresa de registro de marcas: pesquisa de viabilidade no INPI, análise de risco, protocolo e acompanhamento, com atendimento online em todo o Brasil.",
         "areaServed": { "@type": "Country", "name": "Brasil" },
         "serviceType": "Registro de Marcas",
@@ -109,7 +109,7 @@
 
     <!-- Favicons -->
     <link rel="icon" type="image/x-icon" href="favicon.ico" />
-    <link rel="icon" type="image/png" sizes="32x32" href="favicon-192.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png" />
     <link rel="apple-touch-icon" sizes="192x192" href="favicon-192.png" />
     <link rel="icon" type="image/png" sizes="512x512" href="favicon-512.png" />
 
@@ -121,7 +121,7 @@
       href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@300;400;500&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=5" />
+    <link rel="stylesheet" href="styles.css?v=6" />
 
     <!-- Google tag (gtag.js) -->
     <script
@@ -145,7 +145,7 @@
      NAVBAR
 =========================== -->
     <nav id="navbar">
-      <a href="#" class="logo">
+      <a href="/" class="logo" aria-label="Lomazy — início">
         <!-- Substitua o src abaixo pelo caminho da sua logo -->
         <img
           src="images/logo.webp"
@@ -454,30 +454,30 @@
                 <div class="form-row form-row--single">
                   <div class="form-group">
                     <label for="f-marca">Nome da marca</label>
-                    <input type="text" id="f-marca" placeholder="Ex.: Lomazy" autocomplete="off" name="marca" />
+                    <input type="text" id="f-marca" required aria-required="true" placeholder="Ex.: Lomazy" autocomplete="off" name="marca" />
                   </div>
                 </div>
                 <div class="form-row form-row--single">
                   <div class="form-group">
                     <label for="f-atividade">O que a empresa vende ou faz</label>
-                    <input type="text" id="f-atividade" placeholder="Ex.: roupas, restaurante, software" autocomplete="off" name="atividade" />
+                    <input type="text" id="f-atividade" required aria-required="true" placeholder="Ex.: roupas, restaurante, software" autocomplete="off" name="atividade" />
                   </div>
                 </div>
                 <div class="form-row form-row--single">
                   <div class="form-group">
                     <label for="f-nome">Seu nome</label>
-                    <input type="text" id="f-nome" placeholder="Digite seu nome" autocomplete="name" name="name" />
+                    <input type="text" id="f-nome" required aria-required="true" placeholder="Digite seu nome" autocomplete="name" name="name" />
                   </div>
                 </div>
                 <div class="form-row form-row--single">
                   <div class="form-group">
                     <label for="f-whats">WhatsApp</label>
-                    <input type="tel" id="f-whats" placeholder="(11) 99999-9999" autocomplete="tel" name="tel" maxlength="15" inputmode="numeric" />
+                    <input type="tel" id="f-whats" required aria-required="true" placeholder="(11) 99999-9999" autocomplete="tel" name="tel" maxlength="15" inputmode="numeric" />
                   </div>
                 </div>
                 <div class="form-group consent-group">
                   <label class="consent-label" for="f-consentimento">
-                    <input type="checkbox" id="f-consentimento" name="consentimento" />
+                    <input type="checkbox" id="f-consentimento" name="consentimento" required aria-required="true" />
                     <span>Autorizo o uso dos dados informados para receber o retorno da pesquisa pelo WhatsApp, conforme a LGPD.</span>
                   </label>
                 </div>
@@ -1221,7 +1221,7 @@
     <footer>
       <div class="footer-inner">
         <div>
-          <a href="#" class="logo">
+          <a href="/" class="logo" aria-label="Lomazy — início">
             <img
               src="images/logo.webp"
               alt="Lomazy"
