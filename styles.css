@@ -1057,8 +1057,7 @@ section {
 .cert-img {
   width: 100%;
   height: auto;
-  aspect-ratio: 1 / 1;
-  object-fit: cover;
+  object-fit: contain;
   border-radius: 8px;
   display: block;
   border: 2px solid rgba(255, 255, 255, 0.08);
